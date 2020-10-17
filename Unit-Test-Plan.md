@@ -28,7 +28,7 @@ Solution: We could therefore describe our function using the following three tes
  
 ### Describe min:
 
-- it should return 5 when both numbers are same as 5 and 5
+- it should return first number 5 when both numbers are same as 5 and 5
 - it should return 4 when one is 4 and other is 6
 - it should return -2 when one is 10 and other is -2
 
@@ -40,7 +40,7 @@ Solution: We could therefore describe our function using the following three tes
  
 ### Describe max:
 
-- it should return 8 when both the numbers are same as 8 and 8
+- it should return first number 8 when both the numbers are same as 8 and 8
 - it should return 10 when one number is 9 and other is 10
 - it should return 7 when one number is -5 and other is 7
 
