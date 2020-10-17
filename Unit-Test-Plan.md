@@ -29,7 +29,7 @@ Solution: We could therefore describe our function using the following three tes
 ### Describe min:
 
 - it should return first number 5 when both numbers are same as 5 and 5
-- it should return 4 when one is 4 and other is 6
+- it should return 4 when one is 6 and other is 4
 - it should return -2 when one is 10 and other is -2
 
 ## 4.max(a, b)
@@ -42,7 +42,7 @@ Solution: We could therefore describe our function using the following three tes
 
 - it should return first number 8 when both the numbers are same as 8 and 8
 - it should return 10 when one number is 9 and other is 10
-- it should return 7 when one number is -5 and other is 7
+- it should return 7 when one number is 7 and other is -5
 
 ## 5.head(arr)
 
@@ -113,7 +113,7 @@ Solution: We could therefore describe our function using the following three tes
 ### Describe smallest(arr):
 
 - it should return Null if the array is empty
-- it should return 10 if the array is [10,20,50]
+- it should return 10 if the array is [20,10,50]
 - it should return -5 if the array is [-5,0,8]
 
 
@@ -126,7 +126,7 @@ Solution: We could therefore describe our function using the following three tes
 
 
 - it should return Null if the array is empty
-- it should return 50 if the array is [10,20,50]
+- it should return 50 if the array is [10,50,20]
 - it should return 8 if the array is [-5,0,8]
 
 
