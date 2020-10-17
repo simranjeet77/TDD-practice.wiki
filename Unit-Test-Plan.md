@@ -61,7 +61,7 @@ Solution: We could therefore describe our function using the following three tes
 This will be a function that takes a single Array as its argument, and returns the tail of the array, that is, the last value in the array. This can be an array of any kind (Numbers, Strings, Arrays, etc). If the Array is empty, then the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-    ###Describe tail(arr):
+### Describe tail(arr):
 
 - it should return Null if the array is empty
 - it should return 8 if the array is [6,7,8]
