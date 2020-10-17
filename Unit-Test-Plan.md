@@ -89,9 +89,9 @@ Solution: We could therefore describe our function using the following three tes
 
  ### Describe total(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return 30 if the array is [4,8,18]
+- it should return 0 if the array is empty
+- it should return 25 if the array is [5,-5,25]
 
 
 9.average(arr)
