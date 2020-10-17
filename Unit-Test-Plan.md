@@ -112,9 +112,9 @@ Solution: We could therefore describe our function using the following three tes
 
 ### Describe smallest(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return Null if the array is empty
+- it should return 10 if the array is [10,20,50]
+- it should return -5 if the array is [-5,0,8]
 
 
 11.largest(arr)
@@ -124,9 +124,11 @@ Solution: We could therefore describe our function using the following three tes
 
 ### Describe largest(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+
+- it should return Null if the array is empty
+- it should return 50 if the array is [10,20,50]
+- it should return 8 if the array is [-5,0,8]
+
 
 
 12.merge(arr1, arr2)
@@ -136,9 +138,10 @@ Solution: We could therefore describe our function using the following three tes
 
 ### Describe merge(arr1, arr2):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+
+- it should return Null if both arrays are empty
+- it should return [1,-3,0,9] if the arr1 is [1,0] and arr2 is [-3,9]
+- it should return [5,9] if the arr1 is [] and arr2 is [5,9]
 
 
 
