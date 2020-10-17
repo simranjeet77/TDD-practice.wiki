@@ -101,9 +101,9 @@ Solution: We could therefore describe our function using the following three tes
 
 ### Describe average(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return 7.3 if the array is [8,5,9]
+- it should return Null if the array is empty
+- it should return 3 if the array is [8,0,-3,7]
 
 10.smallest(arr)
 
