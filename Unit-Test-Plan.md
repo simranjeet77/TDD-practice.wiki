@@ -52,9 +52,9 @@ Solution: We could therefore describe our function using the following three tes
 
   ### Describe head(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return Null if the array is empty
+- it should return 6 if the array is [6,7,8]
+- it should return 'how are you' if the array is ['how are you']
 
 6.tail(arr)
 
@@ -63,9 +63,9 @@ Solution: We could therefore describe our function using the following three tes
 
     ### Describe tail(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return Null if the array is empty
+- it should return 8 if the array is [6,7,8]
+- it should return 'I am good' if the array is ['I am good']
 
 7.mid(arr)
 
@@ -78,10 +78,9 @@ Solution: We could therefore describe our function using the following three tes
 
    ### Describe mid(arr):
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
-
+- it should return Null if the array is empty
+- it should return 2 if the array is [4,2,8]
+- it should return ["smith","brown"] if the array is  ["john","smith","brown","victoria"] 
 
 8.total(arr)
 
