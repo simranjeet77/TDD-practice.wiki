@@ -1,37 +1,36 @@
-
 1.sum(a, b)
 
 This will be a function that takes two Numbers as arguments, a and b, and returns their sum (ie: a + b).
 Solution: We could therefore describe our function using the following three test cases:
 
-Describe sum:
+### Describe sum:
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
 - it should return 20.1 when adding 19 and 1.1
 
 
-2.product(a, b)
+2.product(a,b)
 
 This will be a function that takes two Numbers as arguments, a and b, and returns their product (ie: a x b).
 Solution: We could therefore describe our function using the following three test cases:
  
-Describe product:
+### Describe product:
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return 10 when multiplying 2 and 5
+- it should return 0 when multiplying 0 and 3
+- it should return 1000 when multiplying 100 and 10
 
 3.min(a, b)
 
 This will be a function that takes two Numbers as arguments, a and b, and returns the smallest of the two. If the two numbers are equal, then the first is returned.
 Solution: We could therefore describe our function using the following three test cases:
  
-Describe min:
+### Describe min:
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return 5 when both numbers are same as 5 and 5
+- it should return 4 when one is 4 and other is 6
+- it should return -2 when one is 10 and other is -2
 
 4.max(a, b)
 
@@ -39,11 +38,11 @@ This will be a function that takes two Numbers as arguments, a and b, and return
 Solution: We could therefore describe our function using the following three test cases:
 
  
-Describe max:
+### Describe max:
 
-- it should return 8 when adding 4 and 4
-- it should return 0 when adding 6 and -6
-- it should return 20.1 when adding 19 and 1.1
+- it should return 8 when both the numbers are same as 8 and 8
+- it should return 10 when one number is 9 and other is 10
+- it should return 7 when one number is -5 and other is 7
 
 5.head(arr)
 
@@ -51,7 +50,7 @@ This will be a function that takes a single Array as its argument, and returns t
 
 Solution: We could therefore describe our function using the following three test cases:
 
-  Describe head(arr):
+  ### Describe head(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -62,7 +61,7 @@ Solution: We could therefore describe our function using the following three tes
 This will be a function that takes a single Array as its argument, and returns the tail of the array, that is, the last value in the array. This can be an array of any kind (Numbers, Strings, Arrays, etc). If the Array is empty, then the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-    Describe tail(arr):
+    ### Describe tail(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -77,7 +76,7 @@ If the array has an even number of elements, it returns a new array with the two
 Note that the provided array can be of any kind (Numbers, Strings, Arrays, etc.). If the array is empty, then the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-   Describe mid(arr):
+   ### Describe mid(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -89,7 +88,7 @@ Solution: We could therefore describe our function using the following three tes
 This will be a function that takes a single Array of Numbers as an argument, and returns the sum of adding up all elements in the array. For example, if the array is [2, 4, 6], then the function should return 12. If the array is empty, then the function should return 0.
 Solution: We could therefore describe our function using the following three test cases:
 
-Describe total(arr):
+ ### Describe total(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -101,7 +100,7 @@ Describe total(arr):
 This will be a function that takes a single Array of Numbers as an argument, and returns the average value of all elements in the array. For example, if the array is [2, 5, 11], then the function should return 3. If the array is empty, then the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-Describe average(arr):
+### Describe average(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -112,7 +111,7 @@ Describe average(arr):
 This will be a function that takes a single Array of Numbers as an argument, and returns the smallest value of all elements in the array. For example, if the array is [2, 5, 11], then the function should return 2. If the array is empty, then the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-Describe smallest(arr):
+### Describe smallest(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -124,7 +123,7 @@ Describe smallest(arr):
 This will be a function that takes a single Array of Numbers as an argument, and returns the largest value of all elements in the array. For example, if the array is [2, 5, 11], then the function should return 11. If the array is empty, then the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-Describe largest(arr):
+### Describe largest(arr):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
@@ -136,7 +135,7 @@ Describe largest(arr):
 This will be a function that takes two Arrays of Numbers as arguments, arr1 and arr2, and returns a new array containing the elements of arr1 and arr2 in alternating order. For example, if arr1 is [4, 7] and arr2 is [-9, 0], then the return value should be [4, -9, 7, 0]. If one of the arrays is empty, the function should return the other array. If both arrays are empty, the function should return null.
 Solution: We could therefore describe our function using the following three test cases:
 
-Describe merge(arr1, arr2):
+### Describe merge(arr1, arr2):
 
 - it should return 8 when adding 4 and 4
 - it should return 0 when adding 6 and -6
